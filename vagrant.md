@@ -1,5 +1,16 @@
 ## vagrant
 
+기본 유저, 패스워드<br/>
+user : vagrant<br/>
+password : vagrant<br/>
+<br/>
+user: root<br/>
+password: vagrant<br/>
+
+`기본적으로 호스트의 vagrant 프로그램의 공개키를 가상머신에서 가지고 있기때문에 vagrant 유저의 패스워드는 변경하지 않는것이 좋다.`
+
+<hr/>
+
 박스 관련 명령어
 
 ```sh
@@ -15,6 +26,7 @@ $ vagrant box add centos_private  https://github.com/tommy-muehle/puppet-vagrant
 // 삭제
 $ vagrant box remove [name]
 ```
+<hr/>
 
 가상머신 관련 명령어
 
@@ -65,21 +77,21 @@ $ vagrant snapshot restore [vm-name] [name]
 // 스냅샷 삭제
 $ vagrant snapshot delete [vm-name] [name]
 ```
-
+<hr/>
 Share
 
 ```sh
 // Vagrantfile 공유
 $ vagrant login vagrant share
 ```
-
+<hr/>
 Providers
 
 ```sh
 // default provider 변경
 $ vagrant up –provider=vmware_fusion vagrant up –provider=aws
 ```
-
+<hr/>
 Networking
 
 ```Vagrantfile
@@ -92,7 +104,7 @@ Vagrant.configure("2") do |config|
   config.vm.network :forwarded_port, host: 4567, guest: 80
 end
 ```
-
+<hr/>
 Etc
 
 ```sh
@@ -107,7 +119,7 @@ $ vagrant package
 
 $ vagrant update
 $ vagrant repackage
-
+<hr/>
 // vagrant plugin
 $ vagrant plugin install
 $ vagrant plugin license
