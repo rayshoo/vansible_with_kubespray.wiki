@@ -7,7 +7,7 @@ password : vagrant<br/>
 user: root<br/>
 password: vagrant<br/>
 
-`기본적으로 호스트(vagrant ssh-config)의 공개키를 생성한 가상머신에서 가지고 있기때문에(/home/vagrant/.ssh/authorized_keys) vagrant유저의 패스워드는 변경하지 않도록 한다.`
+`기본적으로 호스트(vagrant ssh-config)의 공개키를 생성한 가상머신에서 가지고 있기때문에(/home/vagrant/.ssh/authorized_keys) 이를 삭제하지 않도록 한다.`
 
 <hr/>
 
