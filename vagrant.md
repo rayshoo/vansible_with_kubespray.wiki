@@ -105,6 +105,16 @@ Vagrant.configure("2") do |config|
 end
 ```
 <hr/>
+Plugin
+
+```sh
+$ vagrant plugin install
+$ vagrant plugin license
+$ vagrant plugin list
+$ vagrant plugin uninstall
+$ vagrant plugin update
+```
+<hr/>
 Etc
 
 ```sh
@@ -119,11 +129,4 @@ $ vagrant package
 
 $ vagrant update
 $ vagrant repackage
-<hr/>
-// vagrant plugin
-$ vagrant plugin install
-$ vagrant plugin license
-$ vagrant plugin list
-$ vagrant plugin uninstall
-$ vagrant plugin update
 ```
