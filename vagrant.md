@@ -36,7 +36,7 @@ $ vagrant status [name|id]
 $ vagrant global-status
 
 // 실행 (실행 시 박스가 없으면 자동으로 다운로드 받는다)
-$ vagrant up [name|id]
+$ vagrant up [name|id] [--color]
 
 // 접속
 $ vagrant ssh [name|id] [--extra_ssh_args]
@@ -49,7 +49,7 @@ $ vagrant halting [name|id]
 $ vagrant reload [name|id]
 
 // 프로비저닝 적용
-$ vagrant provision [vm-name]
+$ vagrant provision [vm-name] [--color]
 
 // 삭제
 $ vagrant destroy
@@ -130,3 +130,6 @@ $ vagrant package
 $ vagrant update
 $ vagrant repackage
 ```
+
+// 참고 사항
+export VAGRANT_FORCE_COLOR=true 하거나 환경변수 등록하면 --color 안해도 적용됨
