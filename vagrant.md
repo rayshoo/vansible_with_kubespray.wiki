@@ -131,5 +131,7 @@ $ vagrant update
 $ vagrant repackage
 ```
 
-// 참고 사항
-export VAGRANT_FORCE_COLOR=true 하거나 환경변수 등록하면 --color 안해도 적용됨
+<hr/>
+
+// 참고 사항<br/>
+`export VAGRANT_FORCE_COLOR=true 하거나 환경변수 등록하면 --color 안해도 적용됨`
