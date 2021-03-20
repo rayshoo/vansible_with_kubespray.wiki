@@ -1,6 +1,6 @@
-## [메인](.)
+## [Main](.)
 
-## [이전 페이지](kubernetes)
+## [Return](kubernetes)
 
 # pod
 echoserver 실행
