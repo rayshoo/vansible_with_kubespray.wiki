@@ -1,6 +1,6 @@
 ## [메인](.)
 
-## [이전 페이지](..)
+## [이전 페이지](kubernetes)
 
 # pod
 echoserver 실행
