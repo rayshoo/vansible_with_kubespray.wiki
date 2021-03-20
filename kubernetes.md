@@ -1,1 +1,1 @@
-## [pod](https://github.com/rayshoo/vansible_with_kubespray/wiki/kubernetes/pod)
+## [pod](pod)
