@@ -1,1 +1,1 @@
-## [pod](pod)
+## [pod](kubernetes/pod)
