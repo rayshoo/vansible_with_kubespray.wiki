@@ -1,4 +1,4 @@
-## ## [Main](.) / [Return](kubernetes)
+## [Main](.) / [Return](kubernetes)
 
 ## [Return](kubernetes)
 
