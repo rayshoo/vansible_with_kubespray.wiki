@@ -1,7 +1,5 @@
 ## [Main](.) / [Return](kubernetes)
 
-## [Return](kubernetes)
-
 # pod
 echoserver 실행
 ```sh
